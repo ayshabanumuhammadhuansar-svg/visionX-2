@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "392171463705",
+    "project_id": "visionx-7899f",
+    "storage_bucket": "visionx-7899f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:392171463705:android:f50a431c15a40aca2bf688",
+        "android_client_info": {
+          "package_name": "com.example.visionx"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8kgB3SLeHApH80XLTDufFWUs5emXsM8s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
